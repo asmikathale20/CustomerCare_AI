@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 CustomerCare AI
 
 A modern AI-inspired customer support chatbot built using Flask and a rule-based NLP engine.
@@ -74,3 +75,6 @@ http://127.0.0.1:5000
 ## 👨‍💻 Author
 
 **ASMI KATHALE**
+=======
+# CustomerCare_AI
+>>>>>>> d709d5ede99068dd522b6a42f90651eae7084e9a
