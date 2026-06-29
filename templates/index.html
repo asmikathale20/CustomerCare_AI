@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CustomerCare AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+
+            🤖 CustomerCare AI
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#">Features</a></li>
+
+            <li><a href="#">About</a></li>
+
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <h1>
+
+            AI Customer Support Assistant
+
+        </h1>
+
+        <p>
+
+            Get instant answers to your questions about orders,
+            payments, refunds, shipping and more.
+
+        </p>
+
+    </section>
+
+    <!-- CHAT -->
+
+    <section class="chat-container">
+
+        <div class="chat-header">
+
+            <div>
+
+                <h2>
+
+                    🤖 CustomerCare AI
+
+                </h2>
+
+                <span class="online">
+
+                    ● Online
+
+                </span>
+
+            </div>
+
+            <button id="clearChat">
+
+                Clear Chat
+
+            </button>
+
+        </div>
+
+        <!-- Chat Messages -->
+
+        <div id="chatBox">
+
+            <div class="bot-message">
+
+                👋 Hello! I'm CustomerCare AI.
+
+                <br><br>
+
+                Ask me about:
+
+                <ul>
+
+                    <li>📦 Orders</li>
+
+                    <li>🚚 Shipping</li>
+
+                    <li>💳 Payments</li>
+
+                    <li>🔄 Refunds</li>
+
+                    <li>❌ Cancellation</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Suggestions -->
+
+        <div class="suggestions">
+
+            <button class="suggestion">
+
+                Track Order
+
+            </button>
+
+            <button class="suggestion">
+
+                Refund Policy
+
+            </button>
+
+            <button class="suggestion">
+
+                Cancel Order
+
+            </button>
+
+            <button class="suggestion">
+
+                Payment Failed
+
+            </button>
+
+        </div>
+
+        <!-- Input -->
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message...">
+
+            <button id="sendBtn">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="features">
+
+        <div class="card">
+
+            <h3>
+
+                ⚡ Fast Replies
+
+            </h3>
+
+            <p>
+
+                Instant responses using NLP-based intent detection.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+
+                🧠 Smart Understanding
+
+            </h3>
+
+            <p>
+
+                Understands different ways users ask questions.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+
+                💬 Natural Conversation
+
+            </h3>
+
+            <p>
+
+                Friendly customer support experience.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+
+            CustomerCare AI
+
+        </h3>
+
+        <p>
+
+            Developed by <strong>ASMI</strong>
+
+        </p>
+
+        <p>
+
+            Flask • Python • NLP • JavaScript
+
+        </p>
+
+        <p>
+
+            © 2026 All Rights Reserved
+
+        </p>
+
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

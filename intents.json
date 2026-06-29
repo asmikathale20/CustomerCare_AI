@@ -1,0 +1,142 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Is anyone there?",
+        "Hi there"
+      ],
+      "responses": [
+        "Hello! 👋 Welcome to CustomerCare AI. How can I help you today?"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "Track my order",
+        "Where is my order?",
+        "Order status",
+        "My order hasn't arrived",
+        "Check my delivery"
+      ],
+      "responses": [
+        "📦 You can track your order using the tracking ID sent to your email after purchase."
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "Shipping",
+        "Delivery time",
+        "How long is delivery?",
+        "Express shipping",
+        "Shipping charges"
+      ],
+      "responses": [
+        "🚚 Standard shipping takes 3–7 business days. Express shipping takes 1–2 business days."
+      ]
+    },
+    {
+      "tag": "refund",
+      "patterns": [
+        "Refund",
+        "Return product",
+        "I want my money back",
+        "Refund policy",
+        "How do I return an item?",
+        "Wrong item received"
+      ],
+      "responses": [
+        "🔄 Refunds are processed within 5–7 business days after your returned item is received."
+      ]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "Cancel my order",
+        "Cancel purchase",
+        "Can I cancel?",
+        "Stop my order"
+      ],
+      "responses": [
+        "❌ Orders can be cancelled before they are shipped. Please contact support immediately."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "Payment failed",
+        "Debit card",
+        "Credit card",
+        "UPI payment",
+        "Payment methods",
+        "Transaction failed"
+      ],
+      "responses": [
+        "💳 We support UPI, Credit Cards, Debit Cards and Net Banking. If payment failed, please wait a few minutes and try again."
+      ]
+    },
+    {
+      "tag": "account",
+      "patterns": [
+        "Login issue",
+        "Forgot password",
+        "Reset password",
+        "Account problem",
+        "Cannot login"
+      ],
+      "responses": [
+        "👤 Click 'Forgot Password' on the login page to reset your password securely."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "Customer support",
+        "Talk to agent",
+        "Need human support",
+        "Phone number",
+        "Email support"
+      ],
+      "responses": [
+        "📞 You can contact our support team at support@customercareai.com or call +91-9876543210."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot",
+        "Appreciate it"
+      ],
+      "responses": [
+        "😊 You're welcome! Happy to help."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you",
+        "Goodbye",
+        "Exit"
+      ],
+      "responses": [
+        "👋 Thank you for using CustomerCare AI. Have a wonderful day!"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "🤔 Sorry, I couldn't understand that. Could you rephrase your question or choose one of the suggested topics?"
+      ]
+    }
+  ]
+}
